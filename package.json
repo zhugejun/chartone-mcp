@@ -1,0 +1,35 @@
+{
+  "name": "@chartone/mcp",
+  "version": "0.1.5",
+  "mcpName": "io.github.zhugejun/chartone",
+  "description": "Branded chart rendering for AI agents. Hosted MCP, zero setup.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhugejun/chart-one.git"
+  },
+  "type": "module",
+  "main": "src/stdio.js",
+  "bin": {
+    "chartone-mcp": "src/stdio.js"
+  },
+  "files": [
+    "src/stdio.js",
+    "src/tools.js",
+    "src/client.js",
+    "src/handlers.js",
+    "src/http-handler.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/stdio.js",
+    "test": "node --test src/test/*.test.js"
+  },
+  "keywords": ["mcp", "chart", "ai", "agents", "visualization"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
